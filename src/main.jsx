@@ -170,7 +170,7 @@ function App() {
           <div className="contact-links">
             <a href={`https://github.com/${GITHUB_USER}`} target="_blank" rel="noreferrer"><Github/> GitHub <ArrowUpRight/></a>
             <a href={LINKEDIN_URL} target="_blank" rel="noreferrer"><Linkedin/> LinkedIn <ArrowUpRight/></a>
-            <a href="mailto:your-email@example.com"><Mail/> Email <ArrowUpRight/></a>
+            <a href="mailto:youssefsayed2006m@gmail.com"><Mail/> Email <ArrowUpRight/></a>
           </div>
         </section>
       </main>
