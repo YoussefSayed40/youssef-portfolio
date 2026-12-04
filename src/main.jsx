@@ -3,7 +3,7 @@ import { createRoot } from "react-dom/client";
 import {
   ArrowUpRight, Github, Linkedin, Mail, Download, Database,
   BarChart3, BrainCircuit, FileSpreadsheet, Code2, Menu, X,
-  Star, GitFork, ExternalLink, LoaderCircle, MapPin, Phone, GraduationCap, Award, Palette
+  Star, GitFork, ExternalLink, LoaderCircle, MapPin, Phone, GraduationCap, Award
 } from "lucide-react";
 import "./styles.css";
 
@@ -20,15 +20,13 @@ const skills = [
   { icon: Database, title: "SQL & PostgreSQL", text: "Querying, joins and aggregation to answer questions from tables." },
   { icon: BarChart3, title: "Data Analysis & EDA", text: "Pandas, NumPy, Matplotlib and Seaborn to find patterns and explain them." },
   { icon: BrainCircuit, title: "Machine Learning", text: "scikit-learn and XGBoost: training, comparing and evaluating models." },
-  { icon: FileSpreadsheet, title: "Excel & Power BI", text: "Preparing data and building dashboards and reports." },
-  { icon: Palette, title: "Figma & Flutter", text: "UI/UX design and app screens, from my graduation project." }
+  { icon: FileSpreadsheet, title: "Excel & Power BI", text: "Preparing data and building dashboards and reports." }
 ];
 
 const doing = [
   "Clean messy data and explore it to find what matters",
   "Train and compare machine learning models, and measure them honestly",
-  "Turn results into charts, reports and dashboards people can read",
-  "Design app screens and user flows in Figma"
+  "Turn results into charts, reports and dashboards people can read"
 ];
 
 const featured = [
@@ -39,12 +37,6 @@ const featured = [
     tech: ["Python", "pandas", "scikit-learn", "XGBoost", "SMOTE", "Flask"],
     link: `https://github.com/${GITHUB_USER}/customer-churn-prediction-and-analysis`,
     linkText: "View on GitHub"
-  },
-  {
-    tag: "GRADUATION PROJECT",
-    title: "Senmar: AI House-Design App",
-    text: "A web and mobile app idea where a user enters their land size and preferences and gets AI-generated house designs, a 3D view and a cost estimate, instead of waiting weeks for an engineering office. I worked in the UI/UX and mobile team: I designed the four core screens in Figma (property setup, design requirements, comparing alternatives, 3D view and export) and worked on the Flutter screens and user flows.",
-    tech: ["Figma", "Flutter", "UI/UX"]
   },
   {
     tag: "DATA SCIENCE",
